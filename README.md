@@ -1,8 +1,6 @@
 # Retrieval method comparison
 
-This repository explores two questions. How much query time can approximate nearest-neighbor search save while recovering the same neighbors as exact search? How well can a model rank drug–target pairs when a protein has no training observations?
-
-The experiments live in two independent Python projects. Each has its own `pyproject.toml` and `uv.lock`. Use Python 3.11 or 3.12 with [uv](https://docs.astral.sh/uv/). Start each setup block at the repository root in a Linux or WSL shell, then run the chosen notebook from top to bottom with its working directory set to the folder containing the notebook.
+The experiments live in two independent Python projects. Each has its own `pyproject.toml` and `uv.lock`. Use Python 3.11 or 3.12 with [uv](https://docs.astral.sh/uv/). Start each setup block at the repository root in a shell, then run the chosen notebook from top to bottom with its working directory set to the folder containing the notebook.
 
 ## Approximate nearest-neighbor search
 
