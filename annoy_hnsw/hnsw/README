@@ -1,0 +1,7 @@
+## Running The Notebooks
+1) Set up venv and install requirements
+2) Register jupyter kernle
+3) Run the notebook
+
+## Misc
+generate_embedding_set.py was originally used to pass the entire dataset into a backbone that has been fine tuned on fashion mnist, so the search was done on trained embeddings. It was mainly for curiosity to see what kind of differences there might be, but ultimately, the tests are ran on the raw normalised pixels. The script is however still required to generate the dataset.

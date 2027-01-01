@@ -1,0 +1,11 @@
+torchvision
+hnswlib
+numpy
+torch
+transformers
+pillow
+datasets
+matplotlib
+scikit-learn
+
+ipykernel
